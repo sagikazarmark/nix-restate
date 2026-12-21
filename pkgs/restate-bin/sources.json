@@ -1,25 +1,25 @@
 {
-  "version": "1.8.1",
+  "version": "1.8.2",
   "assets": {
     "aarch64-darwin": {
-      "restate-cli": "sha256-YCOFTYIRy67kIB8g/1HZAWWlYX7v+f/pXrqU9mH9XyA=",
-      "restate-server": "sha256-4uo9zgEUCYH+TRWgnlNxhoFXTTopD1VmsQJbSiaWo+s=",
-      "restatectl": "sha256-jaK/SiODWUFgAoAuELn1Fz6OneCP7MliruVO63sQjS4="
+      "restate-cli": "sha256-0CenqpPntyDEfTq8q62L/mJYyS5vQzw0VSr+sHiXlxw=",
+      "restate-server": "sha256-m6W60IDeee2At7CL3h1jm+kU7WiG6PrAfsTWdv5PQQs=",
+      "restatectl": "sha256-e1Ban3vCJShsD1DAvGkPmsbnZgANuDExhSRD0LpPKBk="
     },
     "aarch64-linux": {
-      "restate-cli": "sha256-gsq3CCOsfFC7M7DDk811y0a4fwGAkag+tLJMWjMgcvM=",
-      "restate-server": "sha256-fTDUxzppePe05KLAgWP79OVonEU0rwE7uP034ANHSFc=",
-      "restatectl": "sha256-1tfrmbOYvQMAMDfKIPblWE+8L6vEZmAulDFVpAKFro0="
+      "restate-cli": "sha256-/1c0rpQtsCbymFm58qFcmAlfpTPyb/OOLFUp9IRfJJ0=",
+      "restate-server": "sha256-zrQnnr507Mim1vepI8XQ8MvB1O7GHJaEK2pYcV3CYBk=",
+      "restatectl": "sha256-usB/pQzS3rvR0vDYAd7LcB078ur96pEZMhDfDwbEBFM="
     },
     "x86_64-darwin": {
-      "restate-cli": "sha256-PKN3LW2OQaxJuOQWETIt168+83Hg5TEljnuG4javunQ=",
-      "restate-server": "sha256-xsB5KRthcf80NY3ZS5MV1cN0/B4sqWtiVzyvisBH5sA=",
-      "restatectl": "sha256-U69ujV3AhVlBOorfCEjUuByc+I4j0RXw/jhaAgxlpmc="
+      "restate-cli": "sha256-QBJmvTNYBwNNCv6oJABjGrwm9LprucWWTPsCjy435TA=",
+      "restate-server": "sha256-1cjt9FILx54Jpa6EcwAWBOG+Ht0kOga9HS6IxZ8Em84=",
+      "restatectl": "sha256-fDLPuU3xATdXUd+sEjNize1wxXfHqARsf/C5g4gs+BU="
     },
     "x86_64-linux": {
-      "restate-cli": "sha256-EMyQGuPIXljsfE6FYGhvkAyK1lsrLw0T9HzqS575S70=",
-      "restate-server": "sha256-VvEszFTuInZX1NiwcGIoSZd0REJRhO4kKjPjzMKL90U=",
-      "restatectl": "sha256-QrOUc+iHVLqWQvBZXY+HJ3UEst8B3V4mqItDVKRqwhs="
+      "restate-cli": "sha256-pN6UO371AsJEQDHK3ECvzm+ty7YTfDmOZqUUaIq/iTg=",
+      "restate-server": "sha256-F/qlT9T1ry3XFIryCu0S5vRdS9XOVZTFnAqlj+tkCzo=",
+      "restatectl": "sha256-khodxtBs8k3cnK9t7QO9bHfcoMxgZK3ThrwTBpxO840="
     }
   }
 }
