@@ -38,7 +38,7 @@ jobs:
         run: echo "version=$(jq -r .version pkgs/restate-bin/sources.json)" >> "$GITHUB_OUTPUT"
 
       - name: Create pull request
-        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8.1.5
         with:
           # PRs opened with GITHUB_TOKEN don't trigger CI; set UPDATE_TOKEN (PAT or app token) to get checks on the PR
           token: ${{ secrets.UPDATE_TOKEN || secrets.GITHUB_TOKEN }}
